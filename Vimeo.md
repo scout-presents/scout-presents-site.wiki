@@ -4,7 +4,7 @@ When you have a video ready, follow these steps to upload it to the Presents sit
 
 # Uploading to Vimeo
 
-1. Visit [https://vimeo.com/](https://vimeo.com/) and log in with the Scout Presents email and password.
+1. Visit [https://vimeo.com](https://vimeo.com/) and log in with the Scout Presents email and password.
 2. While you are free to organize your videos however you want, we recommend that you create a folder for each video series (e.g. “Our Cool Friends”).
     1. Navigate to “Videos” from the left sidebar.
     2. Select the folder corresponding to the series you would like to add to or click “New folder.”
@@ -25,4 +25,4 @@ Your task will likely end here. However, in the rare case that you might need to
 4. Still in advanced settings, select “Embed” from the left sidebar.
 5. Ensure that “Presents standard video player” is selected from the dropdown menu. It is important to not delete this preset and to not adjust the settings below the dropdown menu.
 
-Your video is now all set in Vimeo, but we’re not done yet! Read on in our Prismic section for steps on embedding the video into the site.
+Your video is now all set in Vimeo, but we’re not done yet! Read on in our [Prismic](https://github.com/scout-presents/scout-presents-site/wiki/Prismic) section for steps on embedding the video into the site.
